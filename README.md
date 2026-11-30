@@ -14,6 +14,8 @@ My personal notes on web security. Shared in case they help someone else. **Lear
 
 - [Security Misconfiguration](vulnerabilities/security-misconfiguration.md)
 
+- [File Upload](vulnerabilities/file-upload.md)
+
 ## Recon
 
 Coming soon...
