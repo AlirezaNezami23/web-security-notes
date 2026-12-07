@@ -16,6 +16,8 @@ My personal notes on web security. Shared in case they help someone else. **Lear
 
 - [File Upload](vulnerabilities/file-upload.md)
 
+- [Path Traversal](vulnerabilities/path-traversal.md)
+
 ## Recon
 
 Coming soon...
