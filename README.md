@@ -18,6 +18,8 @@ My personal notes on web security. Shared in case they help someone else. **Lear
 
 - [Path Traversal](vulnerabilities/path-traversal.md)
 
+- [SQL Injection](vulnerabilities/sql-injection.md)
+
 ## Recon
 
 Coming soon...
