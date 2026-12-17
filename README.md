@@ -20,6 +20,8 @@ My personal notes on web security. Shared in case they help someone else. **Lear
 
 - [SQL Injection](vulnerabilities/sql-injection.md)
 
+- [NOSQL Injection](vulnerabilities/nosql-injection.md)
+
 ## Recon
 
 Coming soon...
