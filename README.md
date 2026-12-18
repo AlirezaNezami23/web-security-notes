@@ -22,6 +22,8 @@ My personal notes on web security. Shared in case they help someone else. **Lear
 
 - [NOSQL Injection](vulnerabilities/nosql-injection.md)
 
+- [Insecure Deserialization](vulnerabilities/insecure-deserialization.md)
+
 ## Recon
 
 Coming soon...
