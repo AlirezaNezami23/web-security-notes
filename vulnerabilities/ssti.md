@@ -49,6 +49,12 @@ In SSTI, the payload executes **inside the template engine on the server** (serv
 - **Report & PDF generation:** any "Preview" or "Generate Report" feature
 - **Template-based email sending:** invoice, newsletter, password-reset emails
 - **User profile/bio:** fields later rendered on another page (profile, "About me")
+
+> 💡 **Tip — Stored (Second-Order) SSTI via Profile Fields:**
+> Don't just check the field you injected into — a lot of SSTI only triggers when the saved value is rendered somewhere *else* in the app. Classic flow:
+> 1. Go to `Profile → First Name`, set it to `{{2*2}}`, then **Save**.
+> 2. The profile page itself might echo it raw (`{{2*2}}`) and look safe.
+> 3. Now check **Member List → that user's Profile** (or any other page that displays the same field): if it renders as `4`, the input passed unchanged through storage but gets evaluated the moment a *different* template consumes it — confirming stored/second-order SSTI even though the original save page looked clean.
 - **CMS / Theme editors:** admin panels that let users edit page templates (some WordPress plugins, custom CMSs)
 - **URL rewriting / custom error pages:** 404 pages that echo part of the URL
 - **Search fields:** some apps build search results through a template engine
