@@ -179,6 +179,7 @@ _Note: Always capture a baseline response (without payloads) first to accurately
 ## 🛠️ 5. Tools & Payload Resources
 
 - **tplmap:** dedicated automated tool for detecting and exploiting SSTI (similar to sqlmap, but for template injection)
+- **[SSTImap](https://github.com/vladko312/SSTImap):** actively maintained fork/successor of tplmap — automated detection and exploitation of SSTI (and Code Injection) across many engines, with an sqlmap-like CLI
 - **Burp Suite:** manual testing, Intruder for payload fuzzing, Collaborator for OOB detection
 - **ffuf / Arjun:** parameter discovery
 - **PayloadsAllTheThings – Server Side Template Injection:** payload repository covering most engines
@@ -191,4 +192,5 @@ _Note: Always capture a baseline response (without payloads) first to accurately
 - ✅ **Sandbox the template engine:** use sandboxed or logic-less modes (e.g. Mustache, or Jinja2's `SandboxedEnvironment`) that restrict access to dangerous objects and methods.
 - ✅ **Allowlist filters/functions:** if users must control part of the template logic, expose only a safe, predefined set of functions.
 - ✅ **Principle of Least Privilege:** run the application process under a low-privileged OS account to limit the impact of an eventual RCE.
+
 
