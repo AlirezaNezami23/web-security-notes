@@ -24,6 +24,8 @@ My personal notes on web security. Shared in case they help someone else. **Lear
 
 - [Insecure Deserialization](vulnerabilities/insecure-deserialization.md)
 
+- [SSTI (Server-Side Template Injection)](vulnerabilities/ssti.md)
+
 ## Recon
 
 Coming soon...
