@@ -26,6 +26,8 @@ My personal notes on web security. Shared in case they help someone else. **Lear
 
 - [SSTI (Server-Side Template Injection)](vulnerabilities/ssti.md)
 
+- [SSRF (Server-Side Request Forgery)](vulnerabilities/ssrf.md)
+
 ## Recon
 
 Coming soon...
