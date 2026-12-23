@@ -28,6 +28,8 @@ My personal notes on web security. Shared in case they help someone else. **Lear
 
 - [SSRF (Server-Side Request Forgery)](vulnerabilities/ssrf.md)
 
+- [XXE (XML External Entity)](vulnerabilities/xxe.md)
+
 ## Recon
 
 Coming soon...
